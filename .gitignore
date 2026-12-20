@@ -1,0 +1,11 @@
+.nextflow*
+work/
+results/alignment/*.bam
+results/alignment/*.bai
+data/ref/*.fa
+data/ref/*.amb
+data/ref/*.ann
+data/ref/*.bwt
+data/ref/*.pac
+data/ref/*.sa
+*.log

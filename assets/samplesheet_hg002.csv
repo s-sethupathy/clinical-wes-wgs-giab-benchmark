@@ -1,0 +1,2 @@
+sample_id,assay,fastq_1,fastq_2
+HG002,wgs,data/HG002_chr22_R1.fastq.gz,data/HG002_chr22_R2.fastq.gz

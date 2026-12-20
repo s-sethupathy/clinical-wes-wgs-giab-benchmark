@@ -1,0 +1,58 @@
+flowchart TB
+    subgraph " "
+    v0["channel.fromPath"]
+    v6["fasta_ch"]
+    v7["bwa_idx_ch"]
+    v10["target_bed_ch"]
+    v15["fasta_fai_ch"]
+    v19["truth_vcf_ch"]
+    v20["truth_tbi_ch"]
+    v21["truth_bed_ch"]
+    end
+    v3(["FASTP_TRIM"])
+    subgraph " "
+    v4[" "]
+    v5[" "]
+    v9[" "]
+    v12[" "]
+    v13[" "]
+    v14[" "]
+    v17[" "]
+    v18[" "]
+    v23[" "]
+    v24[" "]
+    v25[" "]
+    end
+    v8(["BWA_ALIGN_MARKDUP"])
+    v11(["MOSDEPTH_COVERAGE"])
+    v16(["BCFTOOLS_CALL_NORM"])
+    v22(["HAPPY_GIAB_BENCHMARK"])
+    v1(( ))
+    v0 --> v1
+    v1 --> v3
+    v3 --> v8
+    v3 --> v5
+    v3 --> v4
+    v6 --> v8
+    v6 --> v16
+    v6 --> v22
+    v7 --> v8
+    v8 --> v11
+    v8 --> v9
+    v8 --> v16
+    v10 --> v11
+    v10 --> v16
+    v11 --> v14
+    v11 --> v13
+    v11 --> v12
+    v15 --> v16
+    v15 --> v22
+    v16 --> v22
+    v16 --> v18
+    v16 --> v17
+    v19 --> v22
+    v20 --> v22
+    v21 --> v22
+    v22 --> v25
+    v22 --> v24
+    v22 --> v23
